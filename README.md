@@ -20,8 +20,8 @@
 ---
 
 ### Reach Me
-- [Email me](mailto:domeloemail@gmail.com)
-- [Discord](https://discordapp.com/users/1390301320073969786)
+- [Email me] domeloemail@gmail.com
+- [Discord] d0melo
 
 ---
 
